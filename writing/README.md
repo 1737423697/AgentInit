@@ -1,5 +1,7 @@
 ### Evaluation on the Trivia Creative Task
 
+> **Correction to [Table 9](https://aclanthology.org/2025.findings-emnlp.636.pdf#page=14).** Due to a counting error, the Refine score for N = 10 should be **81.9%** instead of 81.5%.
+
 To further assess the generality and robustness of our approach, we conduct experiments on the **Trivia Creative Task**, a creative language generation benchmark that evaluates a model’s capacity for open-ended reasoning and diverse expression.
 
 This evaluation builds on prior experience from projects such as *AutoAgents* and *EvoAgent*, and adapts our framework for application in creative and commonsense-rich tasks.
